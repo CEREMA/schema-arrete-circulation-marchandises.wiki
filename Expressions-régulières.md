@@ -1,4 +1,3 @@
-## Regexes et types de champs
 ### SIRET et chiffres
 	
 	{
