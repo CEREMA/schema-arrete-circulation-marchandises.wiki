@@ -3,7 +3,7 @@
 
 Le requirements.txt est celui du repo, avec la version de frictionless ad-hoc
 
-### Contrôler un schéma vav d'un fichier CSV
+### Contrôler un schéma vis-à-vis d'un fichier CSV
 `C:\Python39\Scripts\frictionless validate --schema schema.json exemple-valide.csv`
 
 Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
@@ -11,5 +11,5 @@ Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
 ### Contrôler un schéma
 `C:\Python39\Scripts\frictionless validate --type schema schema.json`
 
-### Branche develop
+### Branche `develop`
 Elle contient différentes ressources utiles à l'admin et au créateur de schéma.
