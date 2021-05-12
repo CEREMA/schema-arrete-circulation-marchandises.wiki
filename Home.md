@@ -9,7 +9,7 @@ Le requirements.txt est celui du repo, avec la version de frictionless ad-hoc
 Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
 
 ### Contrôler un schéma
-C:\Python39\Scripts\frictionless validate --type schema schema.json
+`C:\Python39\Scripts\frictionless validate --type schema schema.json`
 
 ### Branche develop
 Elle contient différentes ressources utiles à l'admin et au créateur de schéma.
