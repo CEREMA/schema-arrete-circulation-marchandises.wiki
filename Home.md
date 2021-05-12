@@ -1,0 +1,15 @@
+###  Installer frictionless
+`C:\Python39\Scripts\pip install -r requirements.txt`
+
+Le requirements.txt est celui du repo, avec la version de frictionless ad-hoc
+
+### Contrôler un schéma vav d'un fichier CSV
+`C:\Python39\Scripts\frictionless validate --schema schema.json exemple-valide.csv`
+
+Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
+
+### Contrôler un schéma
+C:\Python39\Scripts\frictionless validate --type schema schema.json
+
+### Branche develop
+Elle contient différentes ressources utiles à l'admin et au créateur de schéma.
