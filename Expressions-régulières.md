@@ -145,6 +145,11 @@ https://schema.data.gouv.fr/arsante/schema-dae/latest/documentation.html
 	^https?://(?:[a-z0-9\-]+\.)+[a-z]{2,6}(?:/[^/#?]+)+\.(?:jpg|jpeg|gif|png)
 
 ### Valeurs séparées par une virgule (multivalues)
+#### Types de motorisations
+```
+"^(Poids lourds|Véhicules utilitaires légers|Vélo-cargos|Tous véhicules){1}(\\|(Poids lourds|Véhicules utilitaires légers|Vélo-cargos|Tous véhicules))*$"
+```
+
 #### Public cible
 	(?:(?:^|,)(Tout public|Allocataires|Demandeurs d'emploi|Étrangers|Familles|Jeunes|Personnes en situation de handicap|Séniors))+$
 
