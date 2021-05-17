@@ -13,3 +13,6 @@ Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
 
 ### Branche `develop`
 Elle contient différentes ressources utiles à l'admin et au créateur de schéma.
+
+### Tester des regexes
+https://regexr.com/5t28l
