@@ -15,5 +15,4 @@ Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
 Elle contient différentes ressources utiles à l'admin et au créateur de schéma.
 
 ### Tester des regexes
-Aller sur le site regexr.  
-Ex pour les multivalues séparées par une virgule : https://regexr.com/5t28l
+Aller sur le site regexr. Exemple pour les multivalues séparées par une virgule : https://regexr.com/5t28l
