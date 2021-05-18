@@ -1,7 +1,7 @@
 ###  Installer frictionless
 `C:\Python39\Scripts\pip install -r requirements.txt`
 
-Le requirements.txt est celui du repo, avec la version de frictionless ad-hoc
+[Le requirements.txt est celui du repo](https://github.com/CEREMA/schema-arrete-permanent-circulation/blob/master/requirements.txt), avec la version de frictionless ad-hoc
 
 ### Contrôler un schéma vis-à-vis d'un fichier CSV
 `C:\Python39\Scripts\frictionless validate --schema schema.json exemple-valide.csv`
