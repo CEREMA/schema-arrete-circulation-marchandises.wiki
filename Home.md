@@ -3,7 +3,10 @@
 
 [Le requirements.txt est celui du repo](https://github.com/CEREMA/schema-arrete-permanent-circulation/blob/master/requirements.txt), avec la version de frictionless ad-hoc
 
-### Contrôler un schéma vis-à-vis d'un fichier CSV
+### Contrôler un schéma
+`C:\Python39\Scripts\frictionless validate --type schema schema.json`
+
+### Contrôler un fichier CSV
 `C:\Python39\Scripts\frictionless validate --schema schema.json exemple-valide.csv`
 
 Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
@@ -26,9 +29,6 @@ C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-
 
 pause
 ```
-
-### Contrôler un schéma
-`C:\Python39\Scripts\frictionless validate --type schema schema.json`
 
 ### Branche `develop`
 Elle contient différentes ressources utiles à l'admin et au créateur de schéma.
