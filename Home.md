@@ -8,6 +8,25 @@
 
 Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
 
+Voir scripts/test-exemples.bat pour tester les différents fichiers.
+
+Son contenu est le suivant :
+
+```
+:: exemple générique
+C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-valide.csv
+
+:: exemples
+C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-carros-valide.csv
+C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-fuveau-valide.csv
+C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-gignac-valide.csv
+C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-le-rove-valide.csv
+C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-st-victoret-valide.csv
+C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-vence-valide.csv
+
+pause
+```
+
 ### Contrôler un schéma
 `C:\Python39\Scripts\frictionless validate --type schema schema.json`
 
