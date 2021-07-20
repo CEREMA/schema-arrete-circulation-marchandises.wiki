@@ -14,5 +14,8 @@ Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
 ### Branche `develop`
 Elle contient différentes ressources utiles à l'admin et au créateur de schéma.
 
+### Comparer master à une version taggée
+https://github.com/CEREMA/schema-arrete-circulation-marchandises/compare/master...v0.4.1
+
 ### Tester des regexes
 Aller sur le site regexr. Exemple pour les multivalues séparées par une virgule : https://regexr.com/5t28l
