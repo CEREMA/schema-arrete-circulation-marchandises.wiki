@@ -1,6 +1,9 @@
 ###  Installer frictionless
 `C:\Python39\Scripts\pip install -r requirements.txt`
 
+### Générer la doc' au format Markdown
+`schema-to-md-table.py`
+
 [Le requirements.txt est celui du repo](https://github.com/CEREMA/schema-arrete-permanent-circulation/blob/master/requirements.txt), avec la version de frictionless ad-hoc
 
 ### Contrôler un schéma
