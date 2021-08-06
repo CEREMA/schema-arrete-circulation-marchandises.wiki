@@ -42,6 +42,7 @@ C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-
 pause
 ```
 
+## Autres
 ### Branche `develop`
 Elle contient différentes ressources utiles à l'admin et au créateur de schéma.
 
