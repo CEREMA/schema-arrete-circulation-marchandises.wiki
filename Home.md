@@ -1,6 +1,9 @@
 ###  Installer frictionless
 `C:\Python39\Scripts\pip install -r requirements.txt`
 
+### Installer table_schema_to_md
+C:\Python39\Scripts\pip install table_schema_to_markdown
+
 ### Générer la doc' au format Markdown
 `schema-to-md-table.py`
 
