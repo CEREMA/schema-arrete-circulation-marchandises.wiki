@@ -3,7 +3,7 @@
 `C:\Python39\Scripts\pip install -r requirements.txt`
 
 ### Installer table_schema_to_md
-C:\Python39\Scripts\pip install table_schema_to_markdown
+`C:\Python39\Scripts\pip install table_schema_to_markdown`
 
 ## Documentation
 ### Générer la doc' au format Markdown
