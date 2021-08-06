@@ -1,23 +1,29 @@
+## Installation
 ###  Installer frictionless
 `C:\Python39\Scripts\pip install -r requirements.txt`
 
 ### Installer table_schema_to_md
 C:\Python39\Scripts\pip install table_schema_to_markdown
 
+## Documentation
 ### Générer la doc' au format Markdown
 `schema-to-md-table.py`
 
 [Le requirements.txt est celui du repo](https://github.com/CEREMA/schema-arrete-permanent-circulation/blob/master/requirements.txt), avec la version de frictionless ad-hoc
 
+Voir le script `scripts/schema-to-md.bat`
+## Contrôle
 ### Contrôler un schéma
 `C:\Python39\Scripts\frictionless validate --type schema schema.json`
+
+Lancer `scripts/tester-exemples.bat` pour tester le schéma
 
 ### Contrôler un fichier CSV
 `C:\Python39\Scripts\frictionless validate --schema schema.json exemple-valide.csv`
 
 Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
 
-Voir scripts/test-exemples.bat pour tester les différents fichiers.
+Lancer `scripts/tester-exemples.bat` pour tester les différents fichiers.
 
 Son contenu est le suivant :
 
