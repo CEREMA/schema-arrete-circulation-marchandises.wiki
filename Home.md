@@ -5,13 +5,18 @@
 ### Installer table_schema_to_md
 `C:\Python39\Scripts\pip install table_schema_to_markdown`
 
-## Documentation
-### Générer la doc' au format Markdown
+## Générer la doc' au format Markdown
 `schema-to-md-table.py`
 
 [Le requirements.txt est celui du repo](https://github.com/CEREMA/schema-arrete-permanent-circulation/blob/master/requirements.txt), avec la version de frictionless ad-hoc
 
 Voir le script `scripts/schema-to-md.bat`
+
+## Reformater un JSON et le contrôler
+https://jsonformatter.curiousconcept.com/#
+
+Indique si des clés sont dupliquées, et rend le JSON joli et bien formaté (retours à la ligne, etc...)
+
 ## Contrôle
 ### Contrôler un schéma
 `C:\Python39\Scripts\frictionless validate --type schema schema.json`
