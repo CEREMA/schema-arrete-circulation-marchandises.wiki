@@ -1,7 +1,7 @@
 ### Créer une branche
 - créer une branche dev/v.0.7.0
 
-     git checkout -b v.0.7.0
+         git checkout -b v.0.7.0
 
 ### Modifier le schema.json
 - ouvrir schema.json
