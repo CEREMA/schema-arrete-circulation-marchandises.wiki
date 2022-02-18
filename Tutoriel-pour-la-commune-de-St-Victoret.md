@@ -1,3 +1,5 @@
+_L'arrêté proposé ci-dessous est pris à titre d'exemples. Nous ne garantissons par son actualité._
+
 # Tutoriel
 
 > Sur toute la commune, pour les poids lourds > 3.5 T sauf les véhicules de livraison, de travaux et d'urgence  
