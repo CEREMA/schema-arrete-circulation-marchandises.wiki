@@ -1,4 +1,4 @@
-# À propos du schéma
+# À propos
 - [Explications quant au schéma](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Explications-quant-au-sch%C3%A9ma)   
 - [Questions les plus fréquemment posées](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Questions-fr%C3%A9quemment-pos%C3%A9es)
 - [Historique des évolutions](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/CHANGELOG.md)  
