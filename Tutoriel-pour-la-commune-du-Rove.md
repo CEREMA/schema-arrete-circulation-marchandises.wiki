@@ -1,4 +1,4 @@
-Nous avons créé des tutoriels expliquant, pas à pas, comment saisir certains arrêtés. Vous pourrez vous en inspirer.
+_Les arrêtés proposés ci-dessous sont pris à titre d'exemples. Nous ne garantissons par leur actualité._
 
 [Voir une "radiographie" de l'arrêté du Rove](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/exemples/le-rove-radio.md)  
 <a href=https://github.com/CEREMA/schema-arrete-circulation-marchandises/raw/master/exemples/le-rove-radio.jpg target=_blank><img width='30%' src=https://github.com/CEREMA/schema-arrete-circulation-marchandises/raw/master/exemples/le-rove-radio.jpg></a>  
