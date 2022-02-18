@@ -34,5 +34,5 @@
 
 # Pour les admins
 - Frictionless
-- Procédure de mise à jour d'un schéma
-- Exemples d'expressions régulières 
+- [Procédure de mise à jour d'un schéma](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Mettre-%C3%A0-jour-un-sch%C3%A9ma)
+- [Exemples d'expressions régulières](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Exemples-d'expressions-r%C3%A9guli%C3%A8res)
