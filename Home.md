@@ -1,12 +1,12 @@
 # À propos du schéma
-- [Comment le schéma a été conçu](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/A-PROPOS.md)   
+- [Explications quant au schéma](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Explications-quant-au-sch%C3%A9ma)   
 - [Historique des évolutions (CHANGELOG)](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/CHANGELOG.md)  
 
 # Produisez des données d'arrêtés de circulation
-- [S'appuyer sur des tutoriels et exemples de fichiers](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/EXEMPLES.md)   
-- [Utiliser le guide de saisie](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/GUIDE.md)  
+- [S'appuyer sur des tutoriels et exemples de fichiers](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Tutoriels-de-saisie)   
+- [Voir le guide de référence](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Guide-de-r%C3%A9f%C3%A9rence)  
 - [Utiliser `groom-groom`, assistant à la création de données d'arrêtés de circulation](https://cerema-med.shinyapps.io/groom-groom/)  
-- [Avoir les réponses aux questions les plus fréquemment posées](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/FAQ.md)
+- [Avoir les réponses aux questions les plus fréquemment posées](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Questions-fr%C3%A9quemment-pos%C3%A9es)
 
 # Ressources
 - [Article du 20 Septembre 2021 : "Le Cerema publie un standard de données pour dématérialiser les arrêtés de circulation pour le transport de marchandises en ville"](https://www.cerema.fr/fr/projets/cerema-publie-standard-donnees-dematerialiser-arretes)  
