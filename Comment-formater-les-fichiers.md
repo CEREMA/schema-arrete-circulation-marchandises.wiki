@@ -1,6 +1,6 @@
 <!-- Inspiré de : https://github.com/Archivistes75/registre_entrees/blob/master/README.md -->
 
-## Noms de fichiers
+# Noms de fichiers
 
 Les fichiers doivent, autant que possible, respecter les règles de nommage suivantes :
 
@@ -12,7 +12,8 @@ Les fichiers doivent, autant que possible, respecter les règles de nommage suiv
 
 > Exemple : `13001_Aix-en-Provence_2001-04-12.csv`
 > 
-## Format de fichier
+
+# Format de fichier
 Le format de fichier retenu pour la publication des données est le **CSV** (Comma Separated Values, valeurs séparées par des virgules).
 
 Les fichiers doivent, sauf exception et autant que possible, respecter les règles de formatage suivantes :
@@ -27,7 +28,7 @@ Les fichiers doivent, sauf exception et autant que possible, respecter les règl
 
 > Vous pouvez vous inspirer du fichier exemple [https://github.com/CEREMA/schema-arrete-permanent-circulation/blob/master/exemple-valide.csv](exemple-valide.csv)
 
-## Mise en conformité
+# Mise en conformité
 
 Ces conseils reprennent ceux du [Schéma des données locales publié par Open Data france](https://scdl.opendatafrance.net/docs/recommandations-relatives-aux-jeux-de-donnees.html)
 
