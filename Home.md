@@ -8,7 +8,7 @@
 ## Tutoriels
 - [Tutoriel de dématérialisation des arrêtés de la commune du Rove](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Tutoriel-pour-la-commune-du-Rove) 
 - [Tutoriel pour la commune de St Victoret](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Tutoriel-pour-la-commune-de-St-Victoret)
-- [Exemples de données d'autres communes](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Exemples-de-donn%C3%A9es) 
+- [Exemples d'autres communes](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Exemples-de-donn%C3%A9es) 
 
 ## Guide de référence
 - [Voir le guide de référence](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Guide-de-r%C3%A9f%C3%A9rence)  
