@@ -1,58 +1,19 @@
-## Installation
-###  Installer frictionless
-`C:\Python39\Scripts\pip install -r requirements.txt`
+# À propos du schéma
+- [Comment le schéma a été conçu](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/A-PROPOS.md)   
+- [Historique des évolutions (CHANGELOG)](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/CHANGELOG.md)  
 
-### Installer table_schema_to_md
-`C:\Python39\Scripts\pip install table_schema_to_markdown`
+# Produisez des données d'arrêtés de circulation
+- [S'appuyer sur des tutoriels et exemples de fichiers](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/EXEMPLES.md)   
+- [Utiliser le guide de saisie](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/GUIDE.md)  
+- [Utiliser `groom-groom`, assistant à la création de données d'arrêtés de circulation](https://cerema-med.shinyapps.io/groom-groom/)  
+- [Avoir les réponses aux questions les plus fréquemment posées](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/FAQ.md)
 
-## Générer la doc' au format Markdown
-`schema-to-md-table.py`
+# Ressources
+- [Article du 20 Septembre 2021 : "Le Cerema publie un standard de données pour dématérialiser les arrêtés de circulation pour le transport de marchandises en ville"](https://www.cerema.fr/fr/projets/cerema-publie-standard-donnees-dematerialiser-arretes)  
+- [Présentation du 2 Septembre 2021 (Cerema & La Région Sud)](https://docs.google.com/presentation/d/1xXVS5TgF8FJknyRHQW3SxCZFS4M-1_jaUQs1H9hXZRU/edit?usp=sharing)  
+- [Présentation du 8 Juin 2021 (Cerema, La Région Sud & Etalab)](https://docs.google.com/presentation/d/1bEUZsB0HSjZ4NnFQi50sbwd17YuOOjq_rz5jB_0RbkQ/edit?usp=sharing)  
 
-[Le requirements.txt est celui du repo](https://github.com/CEREMA/schema-arrete-permanent-circulation/blob/master/requirements.txt), avec la version de frictionless ad-hoc
-
-Voir le script `scripts/schema-to-md.bat`
-
-## Reformater un JSON et le contrôler
-https://jsonformatter.curiousconcept.com/#
-
-Indique si des clés sont dupliquées, et rend le JSON joli et bien formaté (retours à la ligne, etc...)
-
-## Contrôle
-### Contrôler un schéma
-`C:\Python39\Scripts\frictionless validate --type schema schema.json`
-
-Lancer `scripts/tester-exemples.bat` pour tester le schéma
-
-### Contrôler un fichier CSV
-`C:\Python39\Scripts\frictionless validate --schema schema.json exemple-valide.csv`
-
-Attention, l'ordre des colonnes doit être respecté par rapport au schema.json
-
-Lancer `scripts/tester-exemples.bat` pour tester les différents fichiers.
-
-Son contenu est le suivant :
-
-```
-:: exemple générique
-C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-valide.csv
-
-:: exemples
-C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-carros-valide.csv
-C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-fuveau-valide.csv
-C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-gignac-valide.csv
-C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-le-rove-valide.csv
-C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-st-victoret-valide.csv
-C:\Python39\Scripts\frictionless validate --schema schema.json examples\exemple-vence-valide.csv
-
-pause
-```
-
-## Autres
-### Branche `develop`
-Elle contient différentes ressources utiles à l'admin et au créateur de schéma.
-
-### Comparer master à une version taggée
-https://github.com/CEREMA/schema-arrete-circulation-marchandises/compare/v0.4.1...master
-
-### Tester des regexes
-Aller sur le site regexr. Exemple pour les multivalues séparées par une virgule : https://regexr.com/5t28l
+# Pour les admins
+- Frictionless
+- Procédure de mise à jour d'un schéma
+- Exemples d'expressions régulières 

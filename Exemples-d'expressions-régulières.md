@@ -1,4 +1,4 @@
-### SIRET et chiffres
+# SIRET et chiffres
 	
 	{
 	      "name": "COLL_SIRET",
@@ -12,7 +12,7 @@
 	      }
 	    }
 
-### Nom de voie
+# Nom de voie
 	
 	 {
 	      "name": "ADR_NOMVOIE",
@@ -27,7 +27,7 @@
 	      }
 	    },
 
-### Nom de Commune
+# Nom de Commune
 
 	    {
 	      "name": "ADR_COMMUNE",
@@ -41,7 +41,7 @@
 	      }
 	    },
 
-### FANTOIR underscores
+# FANTOIR underscores
 
 	  {
 	      "name": "ADR_CLE_INTEROP",
@@ -55,7 +55,7 @@
 	      }
 	    },
 
-### Identifiant de parking
+# Identifiant de parking
 
 	    {
 	      "name":"id",
@@ -68,7 +68,7 @@
 	      }
 	    },
 
-### Identifiant de lieu de covoiturage
+# Identifiant de lieu de covoiturage
 
 	{
 	        "name":"id_lieu",
@@ -81,7 +81,7 @@
 	        }
 	    },
 
-### Code INSEE
+# Code INSEE
 
     {
       "name":"insee",
@@ -94,7 +94,7 @@
       }
     },
 
-### Dates
+# Dates
 
   	{
   	        "name":"date_maj",
@@ -107,7 +107,7 @@
   	        }
   	    },
 
-### NA
+# NA
 
     {
       "name":"hauteur_max",
@@ -120,52 +120,52 @@
       }
     },
 
-### Jours
+# Jours
 
 
-### Disponibilité de l’appareil
+## Disponibilité de l’appareil
 https://schema.data.gouv.fr/arsante/schema-dae/latest/documentation.html
 
 	^(7j/7|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|jours fériés|événements){1}(\|(7j/7|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|jours fériés|événements))*$
 
-### Dispnibilité de l'appareil horaire
+## Disponibilité de l'appareil horaire
 https://schema.data.gouv.fr/arsante/schema-dae/latest/documentation.html
 
 	^(heures ouvrables|heures de nuit|24h/24){1}(\|(heures ouvrables|heures de nuit|24h/24))*$
 
-### N° de téléphone
+## N° de téléphone
 https://schema.data.gouv.fr/arsante/schema-dae/latest/documentation.html
 
 	^(\+33|0|\+262|\+269|\+508|\+590|\+594|\+596|\+681|\+687|\+689)[1-9](\d\d){4}$
 
-### URL de Photo
+## URL de Photo
 https://schema.data.gouv.fr/arsante/schema-dae/latest/documentation.html
 
 	^https?://(?:[a-z0-9\-]+\.)+[a-z]{2,6}(?:/[^/#?]+)+\.(?:jpg|jpeg|gif|png)
 
-### Valeurs séparées par une virgule (multivalues)
-#### Types de motorisations
+# Valeurs séparées par une virgule (multivalues)
+## Types de motorisations
 ```
 "^(Poids lourds|Véhicules utilitaires légers|Vélo-cargos|Tous véhicules){1}(\\|(Poids lourds|Véhicules utilitaires légers|Vélo-cargos|Tous véhicules))*$"
 ```
 
-#### Public cible
+## Public cible
 	(?:(?:^|,)(Tout public|Allocataires|Demandeurs d'emploi|Étrangers|Familles|Jeunes|Personnes en situation de handicap|Séniors))+$
 
-#### Modalités d'accès
+## Modalités d'accès
 	(?:(?:^|,)(Accès libre|Sur inscription ou rendez-vous|Public cible|Adhérents))+$
 
-#### Modalités d'accompagnement
+## Modalités d'accompagnement
 	(?:(?:^|,)(Individuel|Collectif))+$
 
 	(?:(?:^|,)(Gratuit|Adhérent|Payant))+$
 
-#### Usages de véhicules
+## Usages de véhicules
 ```
 "(?:(?:^|,)(Autocars|Citernes|Convois funéraires|Bennes à ordures ménagères|Commerçant nomade|Commerçant sédentaire|Desserte locale : déménageur|Livraison|Poids lourds d'urgence|Professions médicales|Riverains|Services publics|Taxis|Transport de carburant|Transport de denrées animales ou végétales|Transport de fonds|Transport de gaz|Transport de matières dangereuses|Transports en commun|Véhicules d'approvisionnement des marchés|Véhicules effectuant du transport exceptionnel au sens de l'article R.433-1 du code de la route et munis d'une autorisation préfectorale|Véhicules de police|Véhicules de secours|Véhicules de transport de matériaux|Véhicules de travaux|Véhicules municipaux|Véhicules munis d'une autorisation|Véhicules porte-voitures|Voitures de transport avec chauffeur))+$"
 ```
 
-## N/A
+# N/A
 https://schema.data.gouv.fr/etalab/schema-stationnement/latest/documentation.html
 
 http://schema.data.gouv.fr/metis-reseaux/infos-travaux/latest.html
@@ -174,24 +174,23 @@ http://schema.data.gouv.fr/metis-reseaux/infos-travaux/latest.html
 
 https://git.opendatafrance.net/scdl/adresses/-/blob/master/schema.json
 
-### Nom de la voie
+# Nom de la voie
 `"^[a-zA-Z0-9\\-\\'\\s\\d\\u00C0-\\u00FF]+$"`
 
-### Nom de la commune
+# Nom de la commune
 `"^[A-Za-z\\s\\-\\u00C0-\\u00FF]+$"`
 
 https://git.opendatafrance.net/scdl/plats-menus-collectifs/-/blob/master/schema.json
 
-### Date de publi d'un plat
+# Date de publi d'un plat
 `"^\\d{4}-[01]\\d-[0-3]\\d([+-][0-2]\\d:[0-5]\\dZ?)?$"`
 
 https://git.opendatafrance.net/scdl/marches-publics/-/blob/master/schema.json
 
-
-### UID
+# UID
 `"^\\d{14}\\d{4}.{1,10}\\d{2}$"`
 
-### Nom de l'acheteur
+# Nom de l'acheteur
 `"[A-Za-zÀÂÄÇÉÈÊËÎÏÔÖÙÛÜŸàâäçéèêëîïôöùûüÿÆŒæœ \\-']*"`
 
 
@@ -203,7 +202,7 @@ https://git.opendatafrance.net/scdl/subventions/-/blob/master/schema.json
 période
 `"^[0-9]{4}\\-[0-9]{2}\\-[0-9]{2}(\\/[0-9]{4}\\-[0-9]{2}\\-[0-9]{2})?$"`
 
-### Dates
+# Dates
 https://git.opendatafrance.net/scdl/plats-menus-collectifs/-/blob/master/schema.json
 
 	 "name":  "platPublicationDate",
@@ -217,7 +216,7 @@ https://git.opendatafrance.net/scdl/plats-menus-collectifs/-/blob/master/schema.
 	 }
 	 },
 
-## Dates
+# Dates
         "dateNotification": {
           "title": "Date de la notification du marché",
           "description": "Date à laquelle le marché a été notifié au(x) titulaire(s), au format AAAA-MM-JJ.",
