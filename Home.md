@@ -17,8 +17,6 @@
 ## Assistant en ligne
 - [Utiliser `groom-groom`, assistant à la création de données d'arrêtés de circulation](https://cerema-med.shinyapps.io/groom-groom/)  
 
-# Ressources
+# Autres
 - [Voir les présentations, articles et autres ressources](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Ressources)
-
-# Pour les admins
 - [Procédures à destination des admins et développeurs](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Pour-les-admins)
