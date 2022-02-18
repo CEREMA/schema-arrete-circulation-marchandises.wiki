@@ -1,4 +1,4 @@
-_Les arrêtés proposés ci-dessous sont pris à titre d'exemples. Nous ne garantissons par leur actualité._
+_L'arrêté proposé ci-dessous est pris à titre d'exemples. Nous ne garantissons par son actualité._
 
 <a href=https://github.com/CEREMA/schema-arrete-circulation-marchandises/raw/master/exemples/le-rove-radio.jpg target=_blank><img width='30%' src=https://github.com/CEREMA/schema-arrete-circulation-marchandises/raw/master/exemples/le-rove-radio.jpg></a>  
 
@@ -9,5 +9,5 @@ _Les arrêtés proposés ci-dessous sont pris à titre d'exemples. Nous ne garan
 
 [Voir le tutoriel de dématérialisation de l'arrêté de la commune du Rove](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/exemples/le-rove.md)
 
-# Résultats
+# Résultat
 [📜 Arrêté](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/exemples/le-rove.jpg) | [Donnée CSV](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/exemples/le-rove.csv)
