@@ -1,6 +1,6 @@
 # À propos du schéma
 - [Explications quant au schéma](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Explications-quant-au-sch%C3%A9ma)   
-- [Avoir les réponses aux questions les plus fréquemment posées](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Questions-fr%C3%A9quemment-pos%C3%A9es)
+- [Questions les plus fréquemment posées](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Questions-fr%C3%A9quemment-pos%C3%A9es)
 - [Historique des évolutions (CHANGELOG)](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/CHANGELOG.md)  
 
 # Produisez des données d'arrêtés de circulation
