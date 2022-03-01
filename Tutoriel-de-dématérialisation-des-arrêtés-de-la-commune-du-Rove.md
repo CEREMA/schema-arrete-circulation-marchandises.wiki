@@ -1,6 +1,6 @@
 # Arrêté du Rove
 
-<img width='60%' src=https://raw.githubusercontent.com/CEREMA/schema-arrete-circulation-marchandises/master/exemples/le-rove.jpg>
+<img width='60%' src=https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/le-rove.jpg>
 
 # `COLL_NOM`, `COLL_INSEE`
 Le code INSEE de la commune est 13088
@@ -13,7 +13,7 @@ Nous pouvons déjà remplir les colonnes :
 
 # `ARR_DATE`
 La date de l'arrêté apparaît en signature.
-![](files/le-rove/arr_date.png)
+![](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/le-rove/arr_date.png)
 
 Nous pouvons la mettre dans la colonne ARR_DATE :
 
@@ -30,7 +30,7 @@ Nous ne trouvons par contre par de référence pour l'arrêté, ni même d'objet
 
 # `ARR_CONSIDERANT` 
 Par contre, nous trouvons une mention pour ARR_CONSIDERANT qui donne la justification pour appliquer l'arrêté :
-![](files/le-rove/arr_considerant.png)
+![](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/le-rove/arr_considerant.png)
 
 | ARR_CONSIDERANT |
 | -- |
@@ -38,7 +38,7 @@ Par contre, nous trouvons une mention pour ARR_CONSIDERANT qui donne la justific
 
 # `REGL_ARTICLE`, `REGL_MODALITE` , `VEH_TYPES` , `VEH_TONNAGE` , `VEH_USAGES`, `EMPRISE_DESIGNATION`, `EMPRISE_DEBUT`, `EMPRISE_FIN`
 L'article 1 stipule la chose suivante :
-![](files/le-rove/article1.png)
+![](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/le-rove/article1.png)
 
 Le premier cas semble concerner les poids lourds > 3.5 T tandis que dans le second semble concerner tous les véhicules transportant des carburants (quel que soit leur tonnage).
 
@@ -52,7 +52,7 @@ Nous rajoutons donc deux lignes dans notre tableau :
 | 1 | Interdit | Tous véhicules | | Transport de matières dangereuses | Avenue Joliot Curie (Traversée du village) | RN568B Entrée Est par l'avenue Jean Jaures	| Rue du Douard à l'Ouest
 
 L'article 2 stipule, lui :
-![](files/le-rove/article2.png)
+![](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/le-rove/article2.png)
 
 Ce règlement s'applique à toute la commune. Nous introduisons la modalité d'autorisation de la façon suivante :
 
@@ -61,8 +61,11 @@ Ce règlement s'applique à toute la commune. Nous introduisons la modalité d'a
 | 2 | Autorise | Poids lourds | 3.5 | Livraison\|Transport de gaz\|Transport de carburant | Commune du Rove
 
 ----
-[Voir l'arrêté final de la commune du Rove en CSV](files/le-rove.csv)
+[Voir l'arrêté final de la commune du Rove en CSV](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/le-rove.csv)
 
-----
+# Radiographie
 Pour synthétiser, voici une interprétation de l'arrêté sous la forme de champs :
-![](files/le-rove-radio.jpg)
+![](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/le-rove-radio.jpg)
+
+# Résultat
+[📜 Arrêté](files/le-rove.jpg) | [Donnée CSV](https://github.com/CEREMA/schema-arrete-circulation-marchandises/blob/master/exemples/le-rove.csv)
