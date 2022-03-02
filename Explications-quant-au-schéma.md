@@ -1,9 +1,19 @@
-## Conventions de nommage
+# Schéma
+Un schéma offre une façon de structurer une base de données, dans une thématique, de façon standardisées.
+
+Dans le cas des arrêtés de circulation, le jeu de données proposé prend la forme d'un tableau avec des lignes : les règles, et des colonnes : leurs caractéristiques (restrictions par type de véhicule, horaire, rue,...)
+
+Vous pouvez accéder à la documentation du schéma, à savoir la description de chacun des champs d'un jeu de données arrêté ici : http://schema.data.gouv.fr/CEREMA/schema-arrete-circulation-marchandises/0.7.2/documentation.html
+
+# Pourquoi un schéma ?
+En utilisant un schéma, plusieurs acteurs produiront la donnée de la même façon, selon la mêle structure, ce qui autorisera la comparaison de jeux de données, sur le plan spatial et temporel, ainsi que l'assemblage de jeux de données communaux en un seul jeu de données national.
+
+# Conventions de nommage
 Dans ce schéma, les champs sont écrits en majuscules. Le préfixe indique la famille du champ. Ces familles sont visualisables sur le diagramme des champs ci-dessous : 
 
 <p align=center><img with=60% src=https://raw.githubusercontent.com/CEREMA/schema-arrete-circulation/master/mindmaps/arrete-circulation-marchandises.jpeg></p>
 
-## Arrêtés, règlements et articles
+# Arrêtés, règlements et articles
 Un arrêté comprend plusieurs articles. Voire il arrive que des sous-articles soient compris dans un article. On peut ainsi voir l'article 4 et le sous-article 4 bis. Le règlement est contenu, soit dans l'article, soit dans le sous-article si ce dernier existe.
 
 Dans le schéma :
@@ -13,7 +23,7 @@ Dans le schéma :
 
 Le **considérant** (`ARR_CONSIDERANT`) d'un arrêté est la justification, la considération selon laquelle la règlementation s'applique (limitation du bruit à certaines heures, heures de marché,...). Ce dernier apparaît explicitement dans un arrêté sous la forme _Considérant (...)_
 
-## Géométrie
+# Géométrie
 Dans ce schéma, le champ [GEOM_WKT](https://github.com/CEREMA/schema-arrete-permanent-circulation/blob/master/schema-page.md#g%C3%A9om%C3%A9trie-au-format-wkt---propri%C3%A9t%C3%A9-geom_wkt) permet d'intégrer la géométrie de la voie, ou de la portion de voie réglementée au format WKT. Le support du WKT (Well Known Text) a été préféré au JSON car davantage utilisé dans les services SIG et de digitalisation.
 
 On peut utiliser [l'assistant](https://cerema-med.shinyapps.io/groom-groom) pour géoréférencer des rues et en récupérer la géométrie WKT (disponible que sur PACA et Île-de-France pour le moment).
