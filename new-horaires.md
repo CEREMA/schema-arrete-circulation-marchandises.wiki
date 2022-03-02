@@ -7,7 +7,7 @@ Aussi, l'outil yohours permet d'extraire de façon intuitive les chaînes Openin
 # Un cas simple
 Soit cette règle issue de l'arrêté de Cassis de 2019
 
-![](files/horaires/simple.png)
+![](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/horaires/simple.png)
 
 Pour mentionner tous les jours, nous pouvons écrire `Mo-Su`
 
@@ -18,11 +18,9 @@ Nous pouvons dès lors écrire `Mo-Su,PH`
 Nous devons préciser les heures. Pour indiquer l'on ne peut circuler qu'entre 6h et 10h, nous écrivons `06:00-10:00`, ce qui donne au final pour la chaîne complète `Mo-Su,PH 06:00-10:00`
 
 # Mention du lendemain
+Soit l'article 9-3-1 :
 
-Mo-Sa 11:00-19:00, 00:00-06:00; Su,PH 10:00-19:00, 24:00-06:00 
-
-
-![](files/horaires/lendemain.png)
+![](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/horaires/lendemain.png)
 
 Ici, nous avons deux périodes :
 
@@ -60,12 +58,11 @@ Du coup, nous remplissons la colonne PERIODE_DEBUT à et la colonne PERIODE_FIN 
 ## Dans le tableau
 Voici à quoi ressemblent les informations dans le tableau :
 
-![](files/horaires/tableau.png)
+![](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/horaires/tableau.png)
 
-    
-
+   
 # A partir de
 
-![](files/horaires/des.png)
+![](https://raw.githubusercontent.com/wiki/CEREMA/schema-arrete-circulation-marchandises/files/horaires/des.png)
 
 Ici, l'heure de fin n'est pas indiquée. Nous écrivons `Su,PH 10:00+`
