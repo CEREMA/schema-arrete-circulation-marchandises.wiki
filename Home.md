@@ -1,10 +1,10 @@
 # Wiki
 Les wikis sont là pour vous aider à prendre connaissance du schéma, à savoir comment l'utiliser pour produire des données d'arrêtés de circulation qui soient de qualité.
 
-## 📃 Je souhaite faire connaissance avec le schéma et produire des données qui respectent le standard
-[Consultez le wiki hébergé sur le site d'OpenDataFrance](https://opendatafrance.gitbook.io/fablog/espace-arretes/accueil)
+## 📃 Faire connaissance avec le schéma et produire des données de qualité
+[Consulter le wiki hébergé sur le site d'OpenDataFrance](https://opendatafrance.gitbook.io/fablog/espace-arretes/accueil)
 
-## ✍️ Je souhaite contribuer au schéma et le faire évoluer
+## ✍️ Contribuer au schéma, le faire évoluer
 [Documenter le schéma, contrôler et valider les données
  avec Frictionless](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Documenter-le-sch%C3%A9ma,-contr%C3%B4ler-et-valider-les-donn%C3%A9es)  
 [Procédure de mise à jour d'un schéma](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Mettre-%C3%A0-jour-un-sch%C3%A9ma)
