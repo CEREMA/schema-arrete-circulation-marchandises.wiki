@@ -15,5 +15,5 @@ Les wikis sont là pour vous aider à prendre connaissance du schéma, à savoir
 
 ## Autres
 [Glossaire](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Glossaire)  
-[Relevés de réunion](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Relev%C3%A9s-de-r%C3%A9unions)  
+[Relevés de réunions](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Relev%C3%A9s-de-r%C3%A9unions)  
 [Expressions régulières](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Expressions-r%C3%A9guli%C3%A8res)
