@@ -42,3 +42,6 @@
         git push master
 
 - Créer une release de la 0.7.0 depuis la plateforme github
+
+# Mettre à jour une release
+git tag -d v0.9.2
