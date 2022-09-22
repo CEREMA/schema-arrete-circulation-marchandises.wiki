@@ -7,7 +7,7 @@ Les wikis sont là pour vous aider à prendre connaissance du schéma, à savoir
 ## ✍️ Contribuer au schéma, le faire évoluer
 [Documenter le schéma, contrôler et valider les données
  avec Frictionless](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Documenter-le-sch%C3%A9ma,-contr%C3%B4ler-et-valider-les-donn%C3%A9es)  
-[Mettre à jour un schéma](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Mettre-%C3%A0-jour-un-sch%C3%A9ma)
+[Mettre à jour un schéma](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Mettre-%C3%A0-jour-un-sch%C3%A9ma)  
 [Mettre à jour une release](https://github.com/CEREMA/schema-arrete-circulation-marchandises/wiki/Mettre-%C3%A0-jour-une-release)
 
 ## 🔎 Analyses
