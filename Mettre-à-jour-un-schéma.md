@@ -43,5 +43,10 @@
 
 - Créer une release de la 0.7.0 depuis la plateforme github
 
-# Mettre à jour une release
-git tag -d v0.9.2
+# Mettre à jour la release v0.9.2
+    git tag -d v0.9.2
+    git push origin -d v0.9.2
+    git tag v0.9.2
+    git push origin v0.9.2
+
+Mettre à jour la release v0.9.2
