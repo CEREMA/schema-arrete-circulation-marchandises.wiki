@@ -1,5 +1,5 @@
 # Créer une branche
-- créer une branche dev/v.0.7.0
+Créer une branche dev/v.0.7.0
 
          git checkout -b v.0.7.0
 
@@ -10,7 +10,7 @@
 - ajouter les nouveaux contributeurs du schéma
 
 # Fichiers d'exemple
-- modifier les fichiers CSV d'exemple
+Modifier les fichiers CSV d'exemple
 
 > Attention aux codes INSEE. Le premier 0 peut disparaître. Par ex. 06088 devient 6088. Donc utiliser la fonction chercher/remplacer
 
